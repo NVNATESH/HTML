@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <script>
+            function fiban(){
+                var ch = parseInt(prompt("Enter number of series: "));
+                var a = 0,b =1;
+                document.write("Fibanocci Series : ");
+                if(ch>=1){
+                    document.write(b+" ");
+                }
+                for(var i=1;(a+b)<ch;i++){
+                    c = a+b;
+                    document.write(c+" ");
+                    a = b;
+                    b = c;
+                }
+            }
+        </script>
+    </head>
+    <body onload = "fiban();">
+    </body>
+</html>

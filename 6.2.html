@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Output Methods</title>
+  <script>
+    // 1. Using alert box
+    function showAlert() {
+      alert("This is an alert box!");
+    }
+
+    // 2. Using console.log
+    function showConsole() {
+      console.log("This message is logged to the console.");
+    }
+
+    // 3. Using document.write
+    function showDocumentWrite() {
+      document.write("This is written directly to the document.");
+      
+    }
+
+    // 4. Using innerHTML
+    function showInnerHTML() {
+      document.getElementById("output").innerHTML = "This is displayed using innerHTML.";
+    }
+  </script>
+</head>
+<body>
+
+  <h2>JavaScript Output Methods</h2>
+
+  <button onclick="showAlert()">Show Alert</button>
+  <button onclick="showConsole()">Log to Console</button>
+  <button onclick="showDocumentWrite()">Use document.write</button>
+  <button onclick="showInnerHTML()">Use innerHTML</button>
+
+  <p id="output" style="font-weight: bold; color: green;"></p>
+
+</body>
+</html>

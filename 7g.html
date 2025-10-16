@@ -1,0 +1,16 @@
+<html>
+    <body>
+        <title>
+            Regex Methods
+        </title>
+        <script>
+            let text = "i love JavaScript and Java";
+            let pattern = /Java/;
+            document.write("test();"+pattern.test(text)+"<br>");
+            document.write("exec();"+pattern.exec(text)+"<br>");
+            document.write("match();"+text.match(pattern)+"<br>");
+            document.write("search();"+text.search(pattern)+"<br>");
+            document.write("replace();"+text.replace(pattern,"python")+"<br>");
+        </script>
+    </body>
+</html>

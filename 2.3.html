@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+</head>
+<body>
+  <center>
+    <h2>Student Registration Form</h2>
+  <form>
+    <table border="2"  cellpadding="8" cellspacing="5">
+      <caption><strong>Registration Details</strong></caption>
+      
+      <tr>
+        <td>Full Name:</td>
+        <td><input type="text" required></td>
+      </tr>
+      
+      <tr>
+        <td>Password:</td>
+        <td><input type="password" required></td>
+      </tr>
+      
+      <tr>
+        <td>Age:</td>
+        <td><input type="number" min="1" max="100"></td>
+      </tr>
+      
+      <tr>
+        <td>Date of Birth:</td>
+        <td><input type="date"></td>
+      </tr>
+      
+      <tr>
+        <td>Gender:</td>
+        <td>
+          <input type="radio" value="Male"> Male
+          <input type="radio" value="Female"> Female
+          <input type="radio" value="Other"> Other
+        </td>
+      </tr>
+      
+      <tr>
+        <td>Languages Known:</td>
+        <td>
+          <input type="checkbox" value="English"> English
+          <input type="checkbox" value="Hindi"> Hindi
+          <input type="checkbox" value="Telugu"> Telugu
+        </td>
+      </tr>
+      
+      <tr>
+        <td>Department:</td>
+        <td>
+          <select name="department">
+            <option value="">--Select--</option>
+            <option value="CSE">Computer Science</option>
+            <option value="ECE">Electronics</option>
+            <option value="MECH">Mechanical</option>
+            <option value="CIVIL">Civil</option>
+          </select>
+        </td>
+      </tr>
+      
+      <tr>
+        <td>Address:</td>
+        <td><textarea name="address" rows="4" cols="30"></textarea></td>
+      </tr>
+      
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+  </center>
+</body>
+</html>

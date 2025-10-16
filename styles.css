@@ -1,0 +1,4 @@
+.external-style {
+  color: red;              /* selector: .external-style, property: color, value: red */
+  font-weight: bold;       /* property: font-weight, value: bold */
+}

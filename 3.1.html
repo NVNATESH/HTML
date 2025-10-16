@@ -1,0 +1,76 @@
+<html>
+    <head>
+        <title>
+            semantic HTML Demo
+        </title>
+    <style>
+        body {
+            font-family: Arial;
+            margin : 20px;
+        }
+        header,footer{
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        nav a{
+            margin-right: 15px;
+            text-decoration : none;
+            color : blue;
+        }
+        aside{
+            background-color: #f9f9f9;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        figure{
+            margin : 0;
+        }
+        figcaption{
+            font-style : italic;
+            font-size : 0.9em;
+        }
+        section{
+            margin-bottom: 20px;
+        }
+        .highlight{
+            color: red;
+            font-weight : bold;
+        }
+    </style>
+    </head>
+    <body>
+        <header>
+            <h1>My Web Page</h1>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Articles</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+        <main>
+            <section>
+                <article>
+                    <h2>Understanding semantic Tags</h2>
+                    <p>semantic tags help structure your html document meaningfully. For example <span class="highlight">&lt;article&gt;</span>is used for self contained content like blogposts.</p>
+                    <figure>
+                        <img src = "image1.jpg">
+                        <figcaption>falcon</figcaption>
+                    </figure>
+                </article>
+            </section>
+            <aside>
+                <h3>Did you Know?</h3>
+                <p>The <code>&lt;aside&gt;</code> tag is often used for sidebars,tips and related links</p>
+            </aside>
+            <section>
+                <div>
+                    <h2>More Resources</h2>
+                    <p>Explore tutorials on <span class="highlight">HTML</span> , <span class="highlight">CSS</span> , <span class="highlight">Java Script</span> to build modern websites</p>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2025 website.All Rights reserved.</p>
+        </footer>
+    </body>
+</html>

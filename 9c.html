@@ -1,0 +1,56 @@
+<htmL>
+    <head>
+        <script>
+            function vali(){
+            var a = document.getElementById('a1').value;
+            var b = document.getElementById('a2').value;
+            var c = document.getElementById('a3').value;
+            var d = 0;
+            var e = b.charAt(0);
+            if(e>='a' && e<='z'){
+                d = 1;
+            }
+            if(a.length>6 && d==1) {
+                document.write("Name is valid"+"<br>");
+            }
+            else {
+                document.write("Name is not valid"+"<br>");
+            }
+            if(b.length==10 && parseInt(b)>0){
+                document.write("Number is valid"+"<br>");
+            }
+            else{
+                document.write("Number is not valid"+"<br>");
+            }
+            if(c.includes('@') && c.includes(".") && c.length>2){
+                document.write("Email is valid");
+            }
+            else{
+                document.write("Email is not valid");
+            }
+            }
+        </script>
+    </head>
+    <center>
+    <body>
+        <h1>WEB PAGE VALIDATION</h1>
+        Username   :
+        <br>
+            <input type="text" id = 'a1'>
+            <br>
+        Phone Number:
+        <br>
+            <th><input type = "number" id = 'a2'></th>
+            <br>
+        Email:
+        <br>
+            <input type="email" id = 'a3'>
+        <br>
+        </tr>
+        </table>
+        <center>
+            <input type="button" value = "Submit" onClick="vali();">
+        </center>
+    </body>
+    </center>
+</htmL>

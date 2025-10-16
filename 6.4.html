@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Voter Info</title>
+</head>
+<body>
+
+<script>
+  // Ask for name and age
+  var name = prompt("Enter your name:");
+  var age = prompt("Enter your age:");
+  // Check voting eligibility
+  var status = (age >= 18) ? "Can Vote" : "Cannot Vote";
+  // Show result in table
+  document.write("<h2>Voter Information</h2>");
+  document.write("<table border='1'>");
+  document.write("<tr><th>Name</th><th>Age</th><th>Status</th></tr>");
+  document.write("<tr><td>" + name + "</td><td>" + age + "</td><td>" + status + "</td></tr>");
+  document.write("</table>");
+</script>
+</body>
+</html>

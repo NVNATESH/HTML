@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Input Methods</title>
+  <script>
+    // 1. Using prompt()
+    function takePromptInput() {
+      let name = prompt("Enter your name:");
+      alert("Hello, " + name + "!");
+    }
+
+    // 2. Using form input and accessing via DOM
+    function takeFormInput() {
+      let userInput = document.getElementById("formInput").value;
+      alert("You entered: " + userInput);
+    }
+
+    // 3. Using event listener on input field
+    function setupListener() {
+      document.getElementById("liveInput").addEventListener("input", function() {
+        document.getElementById("liveOutput").innerText = "Live input: " + this.value;
+      });
+    }
+
+    window.onload = setupListener;
+  </script>
+</head>
+<body>
+
+  <h2>JavaScript Input Methods</h2>
+
+  <!-- Method 1: Prompt -->
+  <button onclick="takePromptInput()">Take Input via Prompt</button>
+  <br><br>
+
+  <!-- Method 2: Form Input -->
+  <input type="text" id="formInput" placeholder="Type something">
+  <button onclick="takeFormInput()">Submit Form Input</button>
+  <br><br>
+
+  <!-- Method 3: Live Input Listener -->
+  <input type="text" id="liveInput" placeholder="Type to see live output">
+  <p id="liveOutput" style="font-weight: bold; color: green;"></p>
+
+</body>
+</html>
